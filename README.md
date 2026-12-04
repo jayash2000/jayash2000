@@ -1,80 +1,115 @@
-<h2 align="left">💫 About Me:</h2>
-
-###
-
-<img align="right" height="150" src="https://i.pinimg.com/originals/11/2f/b3/112fb3c8ccea31c02221f7b285f78d24.gif"  />
-
-###
-
-<p align="left">👋 Hi, I’m @jayash101<br>👀 I’m interested in Web Development<br>🌱 I’m proficient in Vanilla HTML, CSS, JS, React and Next.<br>💞️ I’m looking to collaborate with good people<br>📫 How to reach: {LinkedIn Id: https://www.linkedin.com/in/jayash-basnet-199383321/}</p>
-
-###
-
-<br clear="both">
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jayash101&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=jayash101&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=gruvbox&hide_border=false" height="150" alt="languages graph"  />
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · jayash2000</sub></p>
+<h1>Jayash Basnet</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+
+<p><a href="https://github.com/jayash2000">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/258887600?u=8713cc5ee23b5219ff8b1c123ea0cb5ea6cec965&amp;v=4" width="180" alt="Jayash Basnet GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
-###
+<h2>What teams can evaluate quickly</h2>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="30" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="30" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="30" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="30" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="30" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-</div>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · TypeScript · Vue</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>13 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>72 contributions · 22 active days</p></td>
+</tr>
+</table>
 
-###
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-<div align="left">
-  <a href="https://www.instagram.com/jayashbasnet01" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="jayashbasnetit@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/jayash-basnet-199383321/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
+<h2>Proof at a glance</h2>
 
-###
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>13</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>72</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jayash101/jayash101/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jayash101/jayash101/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/jayash101/jayash101/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=jayash2000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F258887600%3Fu%3D8713cc5ee23b5219ff8b1c123ea0cb5ea6cec965%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=jayash2000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F258887600%3Fu%3D8713cc5ee23b5219ff8b1c123ea0cb5ea6cec965%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Jayash Basnet GitHub proof metrics" />
 </picture>
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+<h2>Selected work</h2>
 
----
-[![](https://visitcount.itsvg.in/api?id=Jayash101&icon=2&color=0)](https://visitcount.itsvg.in)
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=jayash2000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F258887600%3Fu%3D8713cc5ee23b5219ff8b1c123ea0cb5ea6cec965%26v%3D4&repos=jayash2000%2Fbook-api%2Cjayash2000%2Ffuel-efficiency-prediction%2Cjayash2000%2Fcovid19-eda%2Cjayash2000%2Frain-prediction-eda&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=jayash2000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F258887600%3Fu%3D8713cc5ee23b5219ff8b1c123ea0cb5ea6cec965%26v%3D4&repos=jayash2000%2Fbook-api%2Cjayash2000%2Ffuel-efficiency-prediction%2Cjayash2000%2Fcovid19-eda%2Cjayash2000%2Frain-prediction-eda&v=recruiter-projects-1&mode=dark" width="100%" alt="Jayash Basnet selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/jayash2000/book-api">book-api</a></h3>
+<p>Express Typescript backend for book based API</p>
+<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/jayash2000/book-api">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/jayash2000/fuel-efficiency-prediction">fuel-efficiency-prediction</a></h3><p>An exploratory data analysis on fuel efficiency prediction</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/jayash2000/covid19-eda">covid19-eda</a></h3><p>An exploratory data analysis onCOVID-19</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/jayash2000/rain-prediction-eda">rain-prediction-eda</a></h3><p>An exploratory data analysis on rain prediction</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=jayash2000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F258887600%3Fu%3D8713cc5ee23b5219ff8b1c123ea0cb5ea6cec965%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=jayash2000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F258887600%3Fu%3D8713cc5ee23b5219ff8b1c123ea0cb5ea6cec965%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Jayash Basnet technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>94% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>Vue</strong><br /><sub>2% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=jayash2000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F258887600%3Fu%3D8713cc5ee23b5219ff8b1c123ea0cb5ea6cec965%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=jayash2000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F258887600%3Fu%3D8713cc5ee23b5219ff8b1c123ea0cb5ea6cec965%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Jayash Basnet contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/jayash2000">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Jayash Basnet · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
