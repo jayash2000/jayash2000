@@ -103,5 +103,3 @@
 <td width="38%" valign="middle" align="right"><a href="https://github.com/jayash2000">GitHub</a></td>
 </tr>
 </table>
-
-<p align="center"><sub>Jayash Basnet · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
