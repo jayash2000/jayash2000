@@ -1,22 +1,14 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Jayash%20Basnet&fontSize=54&fontColor=ffffff&animation=fadeIn&desc=Frontend%20%2F%20Full-stack%20Engineer&descAlignY=68" alt="Jayash Basnet header" />
+</p>
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · jayash2000</sub></p>
-<h1>Jayash Basnet</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Building+useful+software;Sharing+the+work+in+public;Open+to+thoughtful+teams+and+ambitious+products" alt="Typing animation" />
+  </a>
+</p>
 
-<p><a href="https://github.com/jayash2000">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/258887600?u=8713cc5ee23b5219ff8b1c123ea0cb5ea6cec965&amp;v=4" width="180" alt="Jayash Basnet GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
+<br />
 
 <h2>What teams can evaluate quickly</h2>
 
